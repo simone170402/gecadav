@@ -536,7 +536,7 @@
 }
 
 /* RESPONSIVE */
-@media (max-width: 1180px) {
+@media (min-width: 769px) and (max-width: 1180px) {
   .hero-wrapper,
   .about-grid,
   .reverse-grid {
@@ -565,7 +565,7 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (min-width: 481px) and (max-width: 768px) {
   .section {
     padding: 82px 0;
   }
